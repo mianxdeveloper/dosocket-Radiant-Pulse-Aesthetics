@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiant Pulse Aesthetics | High-End Wellness</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBlue: '#2A4EBF',
+                        brandAqua: '#E0F7FA',
+                        brandCoral: '#FF6F61',
+                        brandCoralHover: '#ff857a',
+                        darkCharcoal: '#20232A',
+                        lightGray: '#F5F5F5',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fadeIn': 'fadeIn 0.3s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .selection-coral::selection {
+            background-color: #FF6F61;
+            color: white;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #20232A;
+        }
+        h1, h2, h3, h4, .font-brand {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="selection-coral">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-brandCoral rounded-full flex items-center justify-center">
+                    <i data-lucide="sparkles" class="text-white w-6 h-6"></i>
+                </div>
+                <span class="font-poppins font-bold text-2xl text-white tracking-tight">Radiant Pulse</span>
+            </div>
+            
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-white/90 hover:text-brandCoral font-medium transition-colors">Home</a>
+                <a href="#about" class="text-white/90 hover:text-brandCoral font-medium transition-colors">About</a>
+                <a href="#services" class="text-white/90 hover:text-brandCoral font-medium transition-colors">Services</a>
+                <a href="#gallery" class="text-white/90 hover:text-brandCoral font-medium transition-colors">Gallery</a>
+                <a href="#contact" class="text-white/90 hover:text-brandCoral font-medium transition-colors">Contact</a>
+                <button class="bg-brandCoral hover:bg-brandCoralHover text-white px-6 py-2 rounded-full font-semibold transition-all transform hover:scale-105">
+                    Book Now
+                </button>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="md:hidden text-white" onclick="toggleMenu()">
+                <i id="menu-icon" data-lucide="menu" size="30"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-brandBlue border-t border-white/10 p-6 flex flex-col gap-4 animate-fadeIn">
+            <a href="#home" onclick="toggleMenu()" class="text-white text-xl font-semibold">Home</a>
+            <a href="#about" onclick="toggleMenu()" class="text-white text-xl font-semibold">About</a>
+            <a href="#services" onclick="toggleMenu()" class="text-white text-xl font-semibold">Services</a>
+            <a href="#gallery" onclick="toggleMenu()" class="text-white text-xl font-semibold">Gallery</a>
+            <a href="#contact" onclick="toggleMenu()" class="text-white text-xl font-semibold">Contact</a>
+            <button class="bg-brandCoral text-white py-4 rounded-xl font-bold text-center">
+                Book Consultation
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-brandBlue">
+        <!-- Abstract Background -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-20">
+            <div class="absolute top-[-10%] right-[-10%] w-[60%] h-[60%] bg-brandAqua rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[50%] bg-brandCoral rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center pt-20">
+            <h2 class="text-brandAqua font-poppins font-medium text-lg md:text-xl mb-4 tracking-widest uppercase">
+                Aesthetics & Wellness Clinic
+            </h2>
+            <h1 class="text-white font-poppins font-bold text-5xl md:text-8xl leading-tight mb-8">
+                Refine Your Glow with <span class="text-brandCoral">Precision</span> & Care
+            </h1>
+            <p class="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Radiant Pulse Aesthetics combines medical expertise with artistic vision to deliver high-end wellness results that feel as good as they look.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button class="w-full sm:w-auto bg-brandCoral hover:bg-brandCoralHover text-white px-10 py-5 rounded-full font-bold text-lg transition-all shadow-xl hover:shadow-brandCoral/40 transform hover:-translate-y-1">
+                    Book Consultation
+                </button>
+                <button class="w-full sm:w-auto border-2 border-white/30 hover:bg-white/10 text-white px-10 py-5 rounded-full font-bold text-lg transition-all">
+                    Our Treatments
+                </button>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2">
+                <div class="w-1 h-2 bg-white rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 md:py-32 bg-lightGray">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 relative">
+                <div class="absolute -top-6 -left-6 w-32 h-32 bg-brandAqua rounded-2xl -z-10"></div>
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200" alt="Clinic Interior" class="rounded-3xl shadow-2xl object-cover h-[500px] w-full">
+                <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+                    <p class="text-brandBlue font-bold text-4xl">15+</p>
+                    <p class="text-gray-500 font-medium">Years Experience</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-brandBlue font-semibold text-lg uppercase tracking-wider mb-2">Our Philosophy</h2>
+                <h3 class="font-bold text-4xl md:text-5xl mb-6 leading-tight">Where Elegance Meets Your Unique Beauty</h3>
+                <div class="space-y-6 text-darkCharcoal/80 text-lg leading-relaxed">
+                    <p>At Radiant Pulse Aesthetics, we believe that true beauty is about harmony and confidence. Our mission is to provide you with expert care that respects your natural features.</p>
+                    <ul class="space-y-4 pt-4">
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-brandAqua rounded-full flex items-center justify-center">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-brandBlue"></i>
+                            </div>
+                            <span class="font-semibold">Clinically proven techniques</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <div class="w-6 h-6 bg-brandAqua rounded-full flex items-center justify-center">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-brandBlue"></i>
+                            </div>
+                            <span class="font-semibold">Personalized wellness roadmap</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-20">
+            <h2 class="text-brandBlue font-semibold text-lg uppercase tracking-wider mb-2">Signature Services</h2>
+            <h3 class="font-bold text-4xl md:text-5xl">Science-Backed Radiance</h3>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service Card -->
+            <div class="group p-10 bg-brandAqua border border-transparent rounded-3xl transition-all duration-300 hover:border-brandCoral hover:bg-white hover:shadow-2xl hover:-translate-y-2">
+                <div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:bg-brandAqua">
+                    <i data-lucide="sparkles" class="text-brandBlue w-8 h-8"></i>
+                </div>
+                <h4 class="font-bold text-2xl mb-4">Facial Sculpting</h4>
+                <p class="text-darkCharcoal/70 mb-6">Non-invasive contouring treatments designed to enhance your natural bone structure.</p>
+                <a href="#" class="inline-flex items-center gap-2 font-bold text-brandBlue group-hover:text-brandCoral">Learn More <i data-lucide="chevron-right" size="18"></i></a>
+            </div>
+            
+            <div class="group p-10 bg-brandAqua border border-transparent rounded-3xl transition-all duration-300 hover:border-brandCoral hover:bg-white hover:shadow-2xl hover:-translate-y-2">
+                <div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:bg-brandAqua">
+                    <i data-lucide="droplets" class="text-brandBlue w-8 h-8"></i>
+                </div>
+                <h4 class="font-bold text-2xl mb-4">Hydration Therapy</h4>
+                <p class="text-darkCharcoal/70 mb-6">Deep cellular hydration using premium serums for an instant, lasting glow.</p>
+                <a href="#" class="inline-flex items-center gap-2 font-bold text-brandBlue group-hover:text-brandCoral">Learn More <i data-lucide="chevron-right" size="18"></i></a>
+            </div>
+
+            <div class="group p-10 bg-brandAqua border border-transparent rounded-3xl transition-all duration-300 hover:border-brandCoral hover:bg-white hover:shadow-2xl hover:-translate-y-2">
+                <div class="bg-white w-16 h-16 rounded-2xl flex items-center justify-center mb-6 shadow-sm group-hover:bg-brandAqua">
+                    <i data-lucide="shield-check" class="text-brandBlue w-8 h-8"></i>
+                </div>
+                <h4 class="font-bold text-2xl mb-4">Laser Precision</h4>
+                <p class="text-darkCharcoal/70 mb-6">Targeted laser treatments for pigmentation and permanent hair reduction.</p>
+                <a href="#" class="inline-flex items-center gap-2 font-bold text-brandBlue group-hover:text-brandCoral">Learn More <i data-lucide="chevron-right" size="18"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 md:py-32 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <div class="flex justify-center gap-1 mb-4 text-brandCoral">
+                <i data-lucide="star" class="fill-current"></i>
+                <i data-lucide="star" class="fill-current"></i>
+                <i data-lucide="star" class="fill-current"></i>
+                <i data-lucide="star" class="fill-current"></i>
+                <i data-lucide="star" class="fill-current"></i>
+            </div>
+            <h3 class="font-bold text-4xl md:text-5xl">What Our Clients Say</h3>
+        </div>
+        <div class="max-w-4xl mx-auto px-6 relative">
+            <div class="bg-brandAqua p-12 md:p-20 rounded-[40px] text-center relative">
+                <div class="absolute top-10 left-10 text-brandCoral/20 text-9xl leading-none italic font-serif select-none">“</div>
+                <p id="testimonial-text" class="text-2xl md:text-3xl italic leading-relaxed mb-10 text-darkCharcoal">
+                    The attention to detail at Radiant Pulse is unmatched. I've never felt more confident in my skin.
+                </p>
+                <div class="flex flex-col items-center">
+                    <div id="testimonial-avatar" class="w-20 h-20 bg-brandBlue rounded-full mb-4 flex items-center justify-center text-white text-2xl font-bold">S</div>
+                    <h5 id="testimonial-name" class="font-bold text-xl">Sarah Jenkins</h5>
+                    <span id="testimonial-role" class="text-brandBlue font-medium">Loyal Client</span>
+                </div>
+            </div>
+            <!-- Controls -->
+            <div class="flex justify-center mt-8 gap-4">
+                <button onclick="prevTestimonial()" class="w-12 h-12 rounded-full border-2 border-brandAqua flex items-center justify-center hover:bg-brandBlue hover:text-white transition-all text-brandBlue">
+                    <i data-lucide="chevron-left"></i>
+                </button>
+                <button onclick="nextTestimonial()" class="w-12 h-12 rounded-full border-2 border-brandAqua flex items-center justify-center hover:bg-brandBlue hover:text-white transition-all text-brandBlue">
+                    <i data-lucide="chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darkCharcoal text-white py-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-12 border-b border-white/5 pb-16">
+            <div class="space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-brandCoral rounded-full flex items-center justify-center">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    </div>
+                    <span class="font-bold text-2xl">Radiant Pulse</span>
+                </div>
+                <p class="text-gray-400">Empowering your aesthetic journey through innovation and precision.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-xl mb-6">Contact</h4>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex gap-3"><i data-lucide="phone" class="w-5 h-5 text-brandCoral"></i> +1 (555) 234-5678</li>
+                    <li class="flex gap-3"><i data-lucide="mail" class="w-5 h-5 text-brandCoral"></i> hello@radiantpulse.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2024 Radiant Pulse Aesthetics. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Logic
+        const navbar = document.getElementById('navbar');
+        window.onscroll = () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-brandBlue', 'shadow-lg');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('bg-brandBlue', 'shadow-lg');
+                navbar.classList.add('bg-transparent');
+            }
+        };
+
+        // Mobile Menu Logic
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            // Update icon manually because Lucide re-renders
+            menuIcon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
+            lucide.createIcons();
+        }
+
+        // Testimonial Slider Data
+        const testimonials = [
+            {
+                name: "Sarah Jenkins",
+                role: "Loyal Client",
+                content: "The attention to detail at Radiant Pulse is unmatched. I've never felt more confident in my skin. The results from the sculpting treatment were immediate.",
+                initial: "S"
+            },
+            {
+                name: "Michael Chen",
+                role: "Wellness Patient",
+                content: "A truly high-end experience. The clinic is beautiful, and the staff are incredibly professional. Their anti-aging protocol has worked wonders.",
+                initial: "M"
+            }
+        ];
+        let currentIdx = 0;
+
+        function updateTestimonial(idx) {
+            const t = testimonials[idx];
+            document.getElementById('testimonial-text').innerText = t.content;
+            document.getElementById('testimonial-name').innerText = t.name;
+            document.getElementById('testimonial-role').innerText = t.role;
+            document.getElementById('testimonial-avatar').innerText = t.initial;
+        }
+
+        function nextTestimonial() {
+            currentIdx = (currentIdx + 1) % testimonials.length;
+            updateTestimonial(currentIdx);
+        }
+
+        function prevTestimonial() {
+            currentIdx = (currentIdx - 1 + testimonials.length) % testimonials.length;
+            updateTestimonial(currentIdx);
+        }
+    </script>
+</body>
+</html>
